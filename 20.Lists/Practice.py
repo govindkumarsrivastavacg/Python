@@ -106,15 +106,15 @@
 
 
 
-m1=[[1,2],
-    [3,4]]
-m2=[[5,6],
-    [7,8]]
-result=[[0,0],
-        [0,0]]
-for i in range(len(m1)):
-    for j in range(len(m1[i])):
-        result[i][j]=m1[i][j]+m2[i][j]
-print(result)
+# m1=[[1,2],
+#     [3,4]]
+# m2=[[5,6],
+#     [7,8]]
+# result=[[0,0],
+#         [0,0]]
+# for i in range(len(m1)):
+#     for j in range(len(m1[i])):
+#         result[i][j]=m1[i][j]+m2[i][j]
+# print(result)
 
 
