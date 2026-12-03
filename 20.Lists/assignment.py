@@ -255,3 +255,27 @@
 #     for j in range(len(m1[i])):
 #         result[i][j]=m1[i][j]+m2[i][j]
 # print(result)
+
+
+
+
+
+# Q. print in pattern reverse order ever other column
+# l=[[1,2,3],
+#    [4,5,6],
+#    [7,8,9]]
+# x=0
+# for i in l:
+#     if x%2==0:
+#         for j in i:
+#             print(j,end=" ")
+#     else:
+#         i.reverse()
+#         for j in i:
+#             print(j,end=" ")
+#     print()
+#     x+=1
+
+
+
+
