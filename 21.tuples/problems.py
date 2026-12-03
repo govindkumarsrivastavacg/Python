@@ -94,8 +94,8 @@
 # 15.Swap two variables using tuple unpacking.
 
 
-# a=10
-# b=5
-# a,b=b,a
-# print(a)
-# print(b)
+a=10
+b=5
+a,b=b,a
+print(a)
+print(b)
